@@ -1,8 +1,12 @@
-h3 { color: black; font-size: 40px; margin-top: 5px; margin-bottom: 5px; }
+h3 { color: black; font-size: 40px; text-align:center; }
 h1 { font-size: 50px; text-align: center; background-color:#bbbaaf; margin-top: 5px;}
 bgcolor { background-color: #bbbaaf; }
 strong { font-size: 20px; }
 body { font-family: "Inter", sans-serif;}
-.photo { display:circle; height: 300px; float: right;}
-.bi-a-ci-ph {display:flex; gap: 100px;justify-content: center; margin-top: 5px;}
-span { font-size: 20px}
+.photo {height: 333px;}
+.bi-a-ci-ph {display:flex; gap: 111px;justify-content: center; align-items: center; margin-top: 5px;}
+span { font-size: 20px; text-align:center;}
+a { font-size: 20px; text-decoration: none; color: blue;}
+p {font-size: 20px; margin-left: 16px; text-align: justify;}
+li {font-size: 20px; text-align:center; list-style: none}
+h3 {text-align: center;}
