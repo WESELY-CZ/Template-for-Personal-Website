@@ -1,5 +1,8 @@
-h3 { color: black; font-size: 20px; }
-h1 { text-align: center; background-color:#bbbaaf}
-bgcolor { backgound-color: #bbbaaf; }
-strong { font-size: 15px; }
+h3 { color: black; font-size: 40px; margin-top: 5px; margin-bottom: 5px; }
+h1 { font-size: 50px; text-align: center; background-color:#bbbaaf; margin-top: 5px;}
+bgcolor { background-color: #bbbaaf; }
+strong { font-size: 20px; }
 body { font-family: "Inter", sans-serif;}
+.photo { display:circle; height: 300px; float: right;}
+.bi-a-ci-ph {display:flex; gap: 100px;justify-content: center; margin-top: 5px;}
+span { font-size: 20px}
